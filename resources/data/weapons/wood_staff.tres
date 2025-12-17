@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_name = "Bâton en Bois"
+description = "Un bâton magique rudimentaire. Canalise faiblement la magie."
+weapon_type = 4
+damage_type = 1
+might = 2
+hit = 85
+crit = 0
+weight = 1
+range_min = 1
+range_max = 2
+max_uses = 30
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = false
+effective_armored = false

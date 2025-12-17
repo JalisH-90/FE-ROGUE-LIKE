@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/ItemData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_name = "Élixir"
+description = "Un élixir puissant qui restaure tous les HP."
+category = 0
+buy_price = 3000
+sell_price = 1500
+effect_type = 2
+effect_value = 0
+max_uses = 3
+current_uses = 3
+can_target_self = true
+can_target_ally = true
+use_range = 1

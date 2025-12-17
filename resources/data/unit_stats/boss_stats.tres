@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bb0ss5tats"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Chef de Guerre"
+class_description = "Boss puissant avec des statistiques élevées dans tous les domaines."
+unit_class = 3
+hp_max = 35
+strength = 12
+magic = 3
+skill = 10
+speed = 8
+luck = 5
+defense = 14
+resistance = 6
+movement = 5
+constitution = 15
+growth_hp = 0
+growth_str = 0
+growth_mag = 0
+growth_skl = 0
+growth_spd = 0
+growth_lck = 0
+growth_def = 0
+growth_res = 0
+cap_hp = 80
+cap_str = 30
+cap_mag = 30
+cap_skl = 30
+cap_spd = 30
+cap_lck = 30
+cap_def = 30
+cap_res = 30

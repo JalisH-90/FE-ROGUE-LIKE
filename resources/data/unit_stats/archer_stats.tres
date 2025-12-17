@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://barch3r5tats"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Archer"
+class_description = "Unité à distance spécialisée dans l'élimination des unités volantes."
+unit_class = 0
+hp_max = 18
+strength = 5
+magic = 0
+skill = 7
+speed = 7
+luck = 4
+defense = 3
+resistance = 2
+movement = 5
+constitution = 6
+growth_hp = 65
+growth_str = 40
+growth_mag = 0
+growth_skl = 50
+growth_spd = 50
+growth_lck = 35
+growth_def = 20
+growth_res = 20
+cap_hp = 55
+cap_str = 22
+cap_mag = 20
+cap_skl = 28
+cap_spd = 26
+cap_lck = 30
+cap_def = 20
+cap_res = 20

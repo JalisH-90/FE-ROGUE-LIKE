@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bh8bbjti20e0w"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Cavalier"
+class_description = "Unité montée avec grande mobilité. Vulnérable aux armes anti-cavalerie."
+unit_class = 1
+hp_max = 22
+strength = 7
+magic = 0
+skill = 5
+speed = 6
+luck = 3
+defense = 7
+resistance = 1
+movement = 7
+constitution = 10
+growth_hp = 75
+growth_str = 45
+growth_mag = 5
+growth_skl = 40
+growth_spd = 35
+growth_lck = 30
+growth_def = 30
+growth_res = 15
+cap_hp = 60
+cap_str = 24
+cap_mag = 20
+cap_skl = 23
+cap_spd = 22
+cap_lck = 30
+cap_def = 25
+cap_res = 20

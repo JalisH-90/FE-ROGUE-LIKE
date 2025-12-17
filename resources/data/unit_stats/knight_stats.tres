@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bkn1ght5tats"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Chevalier"
+class_description = "Unité lourdement blindée. Très défensif mais lent. Vulnérable aux armes anti-blindé."
+unit_class = 3
+hp_max = 20
+strength = 8
+magic = 0
+skill = 4
+speed = 3
+luck = 2
+defense = 12
+resistance = 1
+movement = 4
+constitution = 14
+growth_hp = 80
+growth_str = 50
+growth_mag = 0
+growth_skl = 30
+growth_spd = 20
+growth_lck = 25
+growth_def = 45
+growth_res = 15
+cap_hp = 65
+cap_str = 26
+cap_mag = 20
+cap_skl = 22
+cap_spd = 18
+cap_lck = 30
+cap_def = 30
+cap_res = 18

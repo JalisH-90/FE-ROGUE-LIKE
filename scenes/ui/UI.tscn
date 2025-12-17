@@ -1,0 +1,234 @@
+[gd_scene load_steps=2 format=3 uid="uid://ui_manager"]
+
+[ext_resource type="Script" path="res://src/ui/UIManager.gd" id="1_uimanager"]
+
+[node name="UI" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_uimanager")
+
+[node name="BattleOverlay" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="ActionMenu" type="PanelContainer" parent="."]
+visible = false
+offset_left = 100.0
+offset_top = 100.0
+offset_right = 220.0
+offset_bottom = 220.0
+
+[node name="VBox" type="VBoxContainer" parent="ActionMenu"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TitleLabel" type="Label" parent="ActionMenu/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Action"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="ActionMenu/VBox"]
+layout_mode = 2
+
+[node name="AttackButton" type="Button" parent="ActionMenu/VBox"]
+layout_mode = 2
+text = "Attaquer"
+
+[node name="ItemsButton" type="Button" parent="ActionMenu/VBox"]
+layout_mode = 2
+disabled = true
+text = "Objets"
+
+[node name="WaitButton" type="Button" parent="ActionMenu/VBox"]
+layout_mode = 2
+text = "Attendre"
+
+[node name="HSeparator2" type="HSeparator" parent="ActionMenu/VBox"]
+layout_mode = 2
+
+[node name="CancelButton" type="Button" parent="ActionMenu/VBox"]
+layout_mode = 2
+text = "Annuler"
+
+[node name="WeaponSelect" type="PanelContainer" parent="."]
+visible = false
+offset_left = 100.0
+offset_top = 100.0
+offset_right = 280.0
+offset_bottom = 200.0
+
+[node name="VBox" type="VBoxContainer" parent="WeaponSelect"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TitleLabel" type="Label" parent="WeaponSelect/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Choisir une arme"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="WeaponSelect/VBox"]
+layout_mode = 2
+
+[node name="WeaponList" type="VBoxContainer" parent="WeaponSelect/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="HSeparator2" type="HSeparator" parent="WeaponSelect/VBox"]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="WeaponSelect/VBox"]
+layout_mode = 2
+text = "Retour"
+
+[node name="CombatForecast" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -120.0
+offset_right = 150.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CombatForecast"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="CombatForecast/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Prévision de Combat"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CombatForecast/VBox"]
+layout_mode = 2
+
+[node name="CombatHBox" type="HBoxContainer" parent="CombatForecast/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="AttackerPanel" type="PanelContainer" parent="CombatForecast/VBox"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="CombatForecast/VBox/AttackerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="HeaderLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.7, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "ATTAQUANT"
+horizontal_alignment = 1
+
+[node name="NameLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Roland"
+horizontal_alignment = 1
+
+[node name="HPLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "HP: 22/22"
+horizontal_alignment = 1
+
+[node name="DamageLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 12
+text = "Dmg: 10"
+horizontal_alignment = 1
+
+[node name="HitLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Hit: 95%"
+horizontal_alignment = 1
+
+[node name="DoubleLabel" type="Label" parent="CombatForecast/VBox/AttackerPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.5, 1)
+theme_override_font_sizes/font_size = 12
+text = "x2"
+horizontal_alignment = 1
+
+[node name="VSLabel" type="Label" parent="CombatForecast/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "VS"
+horizontal_alignment = 1
+
+[node name="DefenderPanel" type="PanelContainer" parent="CombatForecast/VBox"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="CombatForecast/VBox/DefenderPanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="HeaderLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.4, 0.4, 1)
+theme_override_font_sizes/font_size = 12
+text = "DÉFENSEUR"
+horizontal_alignment = 1
+
+[node name="NameLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Gobelin"
+horizontal_alignment = 1
+
+[node name="HPLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "HP: 15/15"
+horizontal_alignment = 1
+
+[node name="DamageLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 12
+text = "Dmg: 5"
+horizontal_alignment = 1
+
+[node name="HitLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Hit: 70%"
+horizontal_alignment = 1
+
+[node name="DoubleLabel" type="Label" parent="CombatForecast/VBox/DefenderPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.5, 1)
+theme_override_font_sizes/font_size = 12
+text = ""
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CombatForecast/VBox"]
+layout_mode = 2
+
+[node name="ButtonsHBox" type="HBoxContainer" parent="CombatForecast/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 20
+
+[node name="ConfirmButton" type="Button" parent="CombatForecast/VBox/ButtonsHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 1, 0.5, 1)
+text = "Confirmer"
+
+[node name="CancelButton" type="Button" parent="CombatForecast/VBox/ButtonsHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.5, 0.5, 1)
+text = "Annuler"

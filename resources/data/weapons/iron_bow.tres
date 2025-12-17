@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_name = "Arc de Fer"
+description = "Un arc basique. Ne peut attaquer qu'à distance."
+weapon_type = 3
+damage_type = 0
+might = 6
+hit = 85
+crit = 0
+weight = 5
+range_min = 2
+range_max = 2
+max_uses = 45
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = true
+effective_armored = false

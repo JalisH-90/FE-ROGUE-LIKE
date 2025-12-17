@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://b3lf1r3"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Brasier"
+description = "Un tome de magie de feu avancé. Très puissant mais lourd."
+weapon_type = 4
+damage_type = 1
+might = 10
+hit = 80
+crit = 0
+weight = 10
+range_min = 1
+range_max = 2
+max_uses = 25
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = false
+effective_armored = false

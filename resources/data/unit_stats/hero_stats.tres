@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1"]
+[ext_resource type="Texture2D" path="res://resources/sprites/roy/roy_blazing_lion.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite_sheet = ExtResource("2")
+class_name_display = "Héros"
+class_description = "Un guerrier polyvalent avec de bonnes stats équilibrées."
+unit_class = 0
+hp_max = 22
+strength = 7
+magic = 1
+skill = 8
+speed = 9
+luck = 6
+defense = 6
+resistance = 2
+movement = 5
+constitution = 9
+growth_hp = 80
+growth_str = 50
+growth_mag = 10
+growth_skl = 50
+growth_spd = 50
+growth_lck = 40
+growth_def = 30
+growth_res = 20
+cap_hp = 60
+cap_str = 26
+cap_mag = 20
+cap_skl = 26
+cap_spd = 28
+cap_lck = 30
+cap_def = 24
+cap_res = 22

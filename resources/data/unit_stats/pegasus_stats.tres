@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bp3g4sus5tats"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Chevalier Pégase"
+class_description = "Unité volante rapide avec haute résistance magique. Très vulnérable aux arcs."
+unit_class = 2
+hp_max = 16
+strength = 5
+magic = 2
+skill = 8
+speed = 10
+luck = 6
+defense = 4
+resistance = 7
+movement = 7
+constitution = 5
+growth_hp = 55
+growth_str = 35
+growth_mag = 20
+growth_skl = 50
+growth_spd = 55
+growth_lck = 45
+growth_def = 15
+growth_res = 40
+cap_hp = 50
+cap_str = 22
+cap_mag = 22
+cap_skl = 26
+cap_spd = 28
+cap_lck = 30
+cap_def = 20
+cap_res = 26

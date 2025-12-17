@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/SkillData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_id = "shield_pulse"
+skill_name = "Shield Pulse"
+description = "Reduit les degats recus de 20% si HP >= 50%."
+skill_type = 4
+sp_cost = 200
+rarity = 4
+trigger = 6
+hp_threshold = 50
+cooldown = 0
+initial_cooldown = 0
+effects = [{
+"type": 8,
+"stat": "",
+"value": 20
+}]
+weapon_type_restriction = []
+move_type_restriction = []
+exclusive_to = ""
+cannot_inherit = false

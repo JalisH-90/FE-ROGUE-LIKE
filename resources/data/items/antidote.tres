@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/ItemData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_name = "Antidote"
+description = "Guérit les altérations de statut négatives."
+category = 1
+buy_price = 200
+sell_price = 100
+effect_type = 3
+effect_value = 0
+max_uses = 3
+current_uses = 3
+can_target_self = true
+can_target_ally = true
+use_range = 1

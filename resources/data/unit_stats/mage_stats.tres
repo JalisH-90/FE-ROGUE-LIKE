@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+class_name_display = "Mage"
+class_description = "Un lanceur de sorts puissant mais fragile."
+unit_class = 4
+hp_max = 16
+strength = 1
+magic = 8
+skill = 6
+speed = 7
+luck = 5
+defense = 2
+resistance = 7
+movement = 5
+constitution = 5
+growth_hp = 50
+growth_str = 5
+growth_mag = 60
+growth_skl = 45
+growth_spd = 40
+growth_lck = 35
+growth_def = 10
+growth_res = 50
+cap_hp = 50
+cap_str = 15
+cap_mag = 30
+cap_skl = 24
+cap_spd = 26
+cap_lck = 30
+cap_def = 15
+cap_res = 28

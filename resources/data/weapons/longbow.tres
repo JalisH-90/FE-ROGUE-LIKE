@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://bl0ngb0w"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Arc Long"
+description = "Un arc à longue portée. Peut attaquer de très loin mais moins précis."
+weapon_type = 3
+damage_type = 0
+might = 5
+hit = 70
+crit = 0
+weight = 10
+range_min = 2
+range_max = 3
+max_uses = 25
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = true
+effective_armored = false

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://bthund3r"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Tonnerre"
+description = "Un tome de magie de foudre. Plus puissant que le feu."
+weapon_type = 4
+damage_type = 1
+might = 8
+hit = 85
+crit = 5
+weight = 6
+range_min = 1
+range_max = 2
+max_uses = 35
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = false
+effective_armored = false

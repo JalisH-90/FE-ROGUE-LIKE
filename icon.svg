@@ -1,0 +1,10 @@
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" fill="#363d52"/>
+  <g transform="translate(32, 32)">
+    <!-- Épée stylisée -->
+    <rect x="28" y="8" width="8" height="48" fill="#e0e0e0"/>
+    <rect x="20" y="48" width="24" height="8" fill="#8b7355"/>
+    <polygon points="32,0 24,8 40,8" fill="#e0e0e0"/>
+  </g>
+  <text x="64" y="100" font-family="Arial" font-size="12" fill="white" text-anchor="middle">TRPG</text>
+</svg>

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://brap13r"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Rapière"
+description = "Épée fine et légère. Efficace contre la cavalerie et les blindés."
+weapon_type = 0
+damage_type = 0
+might = 5
+hit = 95
+crit = 10
+weight = 5
+range_min = 1
+range_max = 1
+max_uses = 40
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = true
+effective_flying = false
+effective_armored = true

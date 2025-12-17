@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/SkillData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_id = "wrath"
+skill_name = "Wrath"
+description = "Si HP <= 75%, degats +10 pendant le combat."
+skill_type = 4
+sp_cost = 200
+rarity = 4
+trigger = 5
+hp_threshold = 75
+cooldown = 0
+initial_cooldown = 0
+effects = [{
+"type": 1,
+"stat": "",
+"value": 10
+}]
+weapon_type_restriction = []
+move_type_restriction = []
+exclusive_to = ""
+cannot_inherit = false

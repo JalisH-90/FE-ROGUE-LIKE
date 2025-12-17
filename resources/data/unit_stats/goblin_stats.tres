@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+class_name_display = "Gobelin"
+class_description = "Un petit monstre rapide mais faible."
+unit_class = 0
+hp_max = 15
+strength = 4
+magic = 0
+skill = 3
+speed = 6
+luck = 2
+defense = 2
+resistance = 0
+movement = 4
+constitution = 6
+growth_hp = 60
+growth_str = 30
+growth_mag = 0
+growth_skl = 25
+growth_spd = 40
+growth_lck = 20
+growth_def = 15
+growth_res = 10
+cap_hp = 40
+cap_str = 18
+cap_mag = 5
+cap_skl = 18
+cap_spd = 22
+cap_lck = 20
+cap_def = 15
+cap_res = 10

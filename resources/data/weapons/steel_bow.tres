@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://bst33lb0w"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Arc d'Acier"
+description = "Un arc puissant en acier. Efficace contre les unités volantes."
+weapon_type = 3
+damage_type = 0
+might = 9
+hit = 80
+crit = 0
+weight = 9
+range_min = 2
+range_max = 2
+max_uses = 30
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = true
+effective_armored = false

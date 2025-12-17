@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="SkillData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/SkillData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skill_id = "fury"
+skill_name = "Fury"
+description = "ATK/SPD/DEF/RES +3. Apres le combat, subit 6 degats."
+skill_type = 3
+sp_cost = 200
+rarity = 4
+trigger = 0
+hp_threshold = 75
+cooldown = 0
+initial_cooldown = 0
+effects = [{
+"type": 0,
+"stat": "atk",
+"value": 3
+}, {
+"type": 0,
+"stat": "spd",
+"value": 3
+}, {
+"type": 0,
+"stat": "def",
+"value": 3
+}, {
+"type": 0,
+"stat": "res",
+"value": 3
+}]
+weapon_type_restriction = []
+move_type_restriction = []
+exclusive_to = ""
+cannot_inherit = false

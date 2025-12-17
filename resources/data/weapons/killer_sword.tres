@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://bk1ll3rsw0rd"]
+
+[ext_resource type="Script" path="res://src/core/WeaponData.gd" id="1_weapon"]
+
+[resource]
+script = ExtResource("1_weapon")
+weapon_name = "Lame Tueuse"
+description = "Une épée conçue pour les coups critiques. Haute chance de critique."
+weapon_type = 0
+damage_type = 0
+might = 7
+hit = 80
+crit = 30
+weight = 7
+range_min = 1
+range_max = 1
+max_uses = 20
+defense_bonus = 0
+resistance_bonus = 0
+effective_cavalry = false
+effective_flying = false
+effective_armored = false

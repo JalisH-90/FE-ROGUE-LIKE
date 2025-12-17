@@ -1,0 +1,84 @@
+[gd_scene load_steps=3 format=3 uid="uid://test_level"]
+
+[ext_resource type="Script" path="res://src/board/GameBoard.gd" id="1_gameboard"]
+[ext_resource type="Script" path="res://src/levels/TestLevel.gd" id="2_testlevel"]
+
+[node name="TestLevel" type="Node2D"]
+script = ExtResource("2_testlevel")
+
+[node name="GameBoard" type="Node2D" parent="."]
+script = ExtResource("1_gameboard")
+
+[node name="TerrainLayer" type="TileMapLayer" parent="GameBoard"]
+
+[node name="OverlayLayer" type="TileMapLayer" parent="GameBoard"]
+
+[node name="Units" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(256, 192)
+zoom = Vector2(1.5, 1.5)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TurnLabel" type="Label" parent="UI"]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 200.0
+offset_bottom = 35.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 18
+text = "Tour: 1"
+
+[node name="StateLabel" type="Label" parent="UI"]
+offset_left = 10.0
+offset_top = 35.0
+offset_right = 200.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.3, 0.7, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 16
+text = "Tour du Joueur"
+
+[node name="InstructionsLabel" type="Label" parent="UI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = -100.0
+offset_right = 300.0
+offset_bottom = -10.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 12
+text = "Cliquez sur une unité bleue
+E = Fin de tour"
+
+[node name="CombatPreviewLabel" type="Label" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -220.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 120.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 11
+text = "Roland vs Gobelin [AVANTAGE]
+─────────────────
+Roland: 10 dmg, 95% hit, 5% crit x2
+Gobelin: 3 dmg, 60% hit"
+horizontal_alignment = 2
+visible = false

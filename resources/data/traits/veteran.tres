@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="TraitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/TraitData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+trait_id = "veteran"
+trait_name = "Veteran"
+description = "Un guerrier experimente. +2 a toutes les stats, mais croissances reduites."
+category = 3
+rarity = 2
+hp_mod = 2
+hp_percent_mod = 0.0
+str_mod = 2
+mag_mod = 2
+skl_mod = 2
+spd_mod = 2
+lck_mod = 2
+def_mod = 2
+res_mod = 2
+mov_mod = 0
+growth_hp_mod = -10
+growth_str_mod = -10
+growth_mag_mod = -10
+growth_skl_mod = -10
+growth_spd_mod = -10
+growth_lck_mod = -10
+growth_def_mod = -10
+growth_res_mod = -10
+hit_mod = 5
+avo_mod = 5
+crit_mod = 5
+crit_avo_mod = 5
+damage_mod = 0
+damage_received_mod = 0.0
+exp_gain_mod = -0.2
+gold_gain_mod = 0.0
+heal_received_mod = 0.0
+special_effects = []
+incompatible_traits = ["prodigy"]
+required_traits = []
+max_stack = 1

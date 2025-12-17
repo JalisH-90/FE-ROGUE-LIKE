@@ -1,0 +1,49 @@
+● Parfait ! J'ai trouvé la solution. Le wiki FEH a des sprites déjà assemblés :
+
+  - Body_AllTex.webp → Corps complet (512×512)
+  - Head_C.webp → Tête (256×128)
+  - Option_Tex.webp → Cape/accessoires
+
+  Je crée un script pour télécharger les sprites :
+
+● Write(~\Documents\TacticalRPGRoguelike\tools\download_feh_sprites.py)
+  ⎿  Wrote 1 lines to
+     ..\..\Documents\TacticalRPGRoguelike\tools\download_feh_sprites.py
+     """
+     Script pour télécharger les sprites de Fire Emblem Heroes depuis le wiki
+     Usage: python download_feh_sprites.py
+     """
+     import os
+     import requests
+     import time
+     # Dossier de destination
+
+● Voici ce que j'ai trouvé :
+
+  Sources de sprites FEH assemblés :
+
+  1. https://feheroes.fandom.com/wiki/Category:Mini_unit_sprite_sheets (4384 fichiers !)
+    - Body_AllTex.webp → Corps complet 512×512
+    - Head_C.webp → Tête 256×128
+    - Option_Tex.webp → Cape/accessoires
+  2. https://www.spriters-resource.com/mobile/fireemblemheroes/ - Sprites individuels
+  3. https://github.com/mlho/ssbp-converter - Outil pour convertir les fichiers .ssbp (plus complexe)
+
+  ---
+  Comment télécharger manuellement :
+
+  1. Va sur https://feheroes.fandom.com/wiki/Category:Mini_unit_sprite_sheets
+  2. Cherche un personnage (ex: "Roy Young Lion")
+  3. Télécharge ses fichiers :
+    - Roy_Young_Lion_Body_AllTex.webp
+    - Roy_Young_Lion_Head_C.webp
+    - Roy_Young_Lion_Option_Tex.webp
+  4. Clique sur l'image → "Voir taille réelle" → Clic droit → Enregistrer
+
+  Pour télécharger en masse :
+
+  - Firefox : Extension "DownThemAll"
+  - Chrome : Extension "Image Downloader"
+
+  ---
+  J'ai créé un fichier tools/download_feh_sprites.py avec la liste de 30 personnages. Tu veux que je t'aide autrement ?

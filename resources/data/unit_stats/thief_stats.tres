@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bth13f5tats"]
+
+[ext_resource type="Script" path="res://src/core/UnitStats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+class_name_display = "Voleur"
+class_description = "Unité agile spécialisée dans l'esquive. Peut ouvrir les coffres et voler des objets."
+unit_class = 0
+hp_max = 16
+strength = 4
+magic = 0
+skill = 6
+speed = 11
+luck = 8
+defense = 2
+resistance = 1
+movement = 6
+constitution = 5
+growth_hp = 50
+growth_str = 30
+growth_mag = 0
+growth_skl = 45
+growth_spd = 60
+growth_lck = 55
+growth_def = 15
+growth_res = 15
+cap_hp = 50
+cap_str = 20
+cap_mag = 20
+cap_skl = 26
+cap_spd = 30
+cap_lck = 30
+cap_def = 18
+cap_res = 18

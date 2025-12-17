@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="TraitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/TraitData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+trait_id = "desperation"
+trait_name = "Desperation"
+description = "Double attaque consecutive si HP < 75%. La fureur du desespere."
+category = 5
+rarity = 2
+hp_mod = 0
+hp_percent_mod = 0.0
+str_mod = 0
+mag_mod = 0
+skl_mod = 0
+spd_mod = 0
+lck_mod = 0
+def_mod = 0
+res_mod = 0
+mov_mod = 0
+growth_hp_mod = 0
+growth_str_mod = 0
+growth_mag_mod = 0
+growth_skl_mod = 0
+growth_spd_mod = 0
+growth_lck_mod = 0
+growth_def_mod = 0
+growth_res_mod = 0
+hit_mod = 0
+avo_mod = 0
+crit_mod = 0
+crit_avo_mod = 0
+damage_mod = 0
+damage_received_mod = 0.0
+exp_gain_mod = 0.0
+gold_gain_mod = 0.0
+heal_received_mod = 0.0
+special_effects = ["desperation"]
+incompatible_traits = []
+required_traits = []
+max_stack = 1

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/ItemData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_name = "Clé de Coffre"
+description = "Permet d'ouvrir un coffre au trésor."
+category = 3
+buy_price = 500
+sell_price = 250
+effect_type = 7
+effect_value = 0
+max_uses = 1
+current_uses = 1
+can_target_self = true
+can_target_ally = false
+use_range = 1
